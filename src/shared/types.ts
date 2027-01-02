@@ -9,7 +9,7 @@ export interface ModelRef {
 export type UserRole = 'admin' | 'member'
 
 /** UI translation language codes (see SUPPORTED_LANGUAGES in constants.ts). */
-export type Language = 'en' | 'fr' | 'es' | 'de' | 'pt-BR' | 'zh-CN' | 'ja' | 'ru' | 'it' | 'pl'
+export type Language = 'en' | 'fr' | 'es' | 'de' | 'pt-BR' | 'zh-CN' | 'ja' | 'ru' | 'it' | 'pl' | 'sv'
 
 // ─── Notification types ────────────────────────────────────────────────────
 

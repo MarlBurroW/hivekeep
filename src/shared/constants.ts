@@ -3,7 +3,7 @@
 
 /** UI translation languages — every code here must have a matching
  *  src/client/locales/<code>.json shipped with the app. */
-export const SUPPORTED_LANGUAGES = ['en', 'fr', 'es', 'de', 'pt-BR', 'zh-CN', 'ja', 'ru', 'it', 'pl'] as const
+export const SUPPORTED_LANGUAGES = ['en', 'fr', 'es', 'de', 'pt-BR', 'zh-CN', 'ja', 'ru', 'it', 'pl', 'sv'] as const
 
 // ─── Agent communication languages ──────────────────────────────────────────
 // Languages a user can ask Agents to speak (user_profiles.agent_language).

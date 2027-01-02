@@ -31,6 +31,7 @@ const LANGUAGES = [
   { value: 'ru', label: 'Русский' },
   { value: 'it', label: 'Italiano' },
   { value: 'pl', label: 'Polski' },
+  { value: 'sv', label: 'Svenska' },
 ] as const
 
 /** Minimal prop surface we actually use; the package's flag components accept a
