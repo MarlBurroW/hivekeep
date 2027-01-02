@@ -17,6 +17,7 @@ const LOCALE_LOADERS: Record<string, () => Promise<{ default: Record<string, unk
   ru: () => import('@/client/locales/ru.json'),
   it: () => import('@/client/locales/it.json'),
   pl: () => import('@/client/locales/pl.json'),
+  sv: () => import('@/client/locales/sv.json'),
 }
 
 // Pre-login/onboarding language: best browser-language match against the
